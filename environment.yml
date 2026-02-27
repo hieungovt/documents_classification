@@ -1,0 +1,21 @@
+name: docs-classification
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  # Data & ML
+  - pandas>=2.1.0
+  - numpy>=1.26.0
+  - scikit-learn>=1.4.0
+  # Conda-available packages
+  - pip:
+    # Snowflake connector
+    - snowflake-connector-python>=3.6.0
+    # MCP server framework (stdio transport)
+    - "mcp[cli]>=1.3.0"
+    # Environment variable loading
+    - python-dotenv>=1.0.0
+    # Google Gemini SDK (for gemini_agent.py)
+    - google-genai>=1.5.0

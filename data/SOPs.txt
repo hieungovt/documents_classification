@@ -1,0 +1,157 @@
+CUSTOMER SUPPORT — STANDARD OPERATING PROCEDURES (SOPs)
+Version 2.4 | Last Updated: 2026-01-15
+===========================================================
+
+SECTION 1: PASSWORD AND ACCOUNT ACCESS
+---------------------------------------
+1.1 Password Reset Procedure
+When a customer reports being unable to log in or states their password reset link has expired, follow these steps:
+  - Verify customer identity by asking for the registered email address and account creation date.
+  - Initiate a new password reset from the admin panel (Admin > Users > Reset Password).
+  - The reset link expires after 60 minutes. Inform the customer to check their spam folder.
+  - If the customer still cannot receive reset emails, escalate to the Technical team for email delivery investigation.
+  - Do NOT share account credentials over chat or email under any circumstances.
+
+1.2 Locked Accounts
+Accounts are automatically locked after 5 failed login attempts within 15 minutes.
+  - To unlock: Admin > Users > Search by email > Account Status > Unlock.
+  - Log the unlock action with timestamp and agent ID in the audit log.
+  - If account was locked due to suspected unauthorized access, flag it for the Security team.
+
+1.3 Two-Factor Authentication (2FA) Issues
+  - If the customer reports not receiving SMS OTP: verify phone number is correct in their profile.
+  - Check if the country code is properly set (+1 for US, +44 for UK, etc.).
+  - If SMS delivery is confirmed delayed, offer TOTP authenticator app as alternative.
+  - Backup codes can be regenerated from Admin > Users > 2FA > Regenerate Backup Codes.
+
+1.4 Single Sign-On (SSO) Troubleshooting
+  - SSO failures are usually caused by Identity Provider (IdP) misconfigurations or certificate expiry.
+  - Ask the customer to provide the error message from the IdP.
+  - Common fix: re-upload the SAML metadata from the IdP in Settings > Authentication > SSO.
+  - If the certificate expired, the customer's IT admin must renew and re-upload it.
+  - Escalate persistent SSO issues to the Engineering team with the full SAML trace.
+
+1.5 Account Ownership Transfer
+  - Requires written consent from the current account owner.
+  - New owner must verify their identity with government-issued ID.
+  - Process: Admin > Account > Transfer Ownership. Timeline: 3–5 business days.
+
+1.6 Account Suspension Appeals
+  - Review the suspension reason in Admin > Users > Suspension Log.
+  - If the suspension was for payment failure, coordinate with Billing to resolve the overdue amount.
+  - Policy violations require escalation to the Trust & Safety team.
+  - SLA for suspension appeal review: 2 business days.
+
+1.7 Data Privacy Requests (GDPR / CCPA / LGPD)
+  - GDPR Article 17 right to erasure: full data deletion must be completed within 30 days.
+  - CCPA right to know: export all data associated with the user within 45 days.
+  - Log all data requests with timestamp, regulation, and agent ID.
+  - Forward to the Legal/Privacy team using the dedicated privacy ticket queue.
+
+SECTION 2: BILLING AND PAYMENTS
+---------------------------------
+2.1 Duplicate Charge Resolution
+  - Verify the duplicate in the billing system: Admin > Billing > Transactions > Search by customer.
+  - If confirmed duplicate: initiate refund from Billing > Refunds > New Refund.
+  - Standard refund timeline: 5–10 business days depending on the payment method.
+  - Credit card refunds appear within 5–7 business days.
+  - Bank transfer refunds may take up to 14 business days.
+
+2.2 Subscription Cancellation and Refunds
+  - Customers must cancel before the renewal date to avoid the next charge.
+  - Partial refunds (pro-rated) are available within 7 days of the billing cycle start.
+  - After 7 days, no refund is issued for the current billing cycle.
+  - To process: Billing > Subscriptions > Customer > Cancel / Adjust.
+
+2.3 Failed Payment Handling
+  - When payment fails: the system retries after 3 days, then again after 7 days.
+  - If all retries fail, the account is downgraded to the free tier automatically.
+  - Notify the customer via email at each retry failure.
+  - To re-activate: customer must update payment method in Account > Billing > Payment Method.
+
+2.4 Invoice Corrections
+  - Wrong billing address or VAT number: issue a corrected invoice from Billing > Invoices > Edit.
+  - Corrected invoices are sent automatically by email.
+  - For multi-currency billing, ensure the customer's region is correctly set in their profile.
+
+2.5 Loyalty / Reward Points
+  - Points are credited within 72 hours of a successful purchase.
+  - If points are missing after 72 hours, manually credit via Admin > Loyalty > Adjust Points.
+  - Points cannot be transferred between accounts.
+
+SECTION 3: SHIPPING AND DELIVERY
+----------------------------------
+3.1 Lost or Delayed Packages
+  - Check the tracking information in Admin > Orders > Tracking.
+  - If no movement for 7 business days, initiate a carrier trace request.
+  - For orders marked as delivered but not received: file a non-delivery claim with the carrier.
+  - Resolution timeline: 7–14 business days for the carrier investigation.
+  - If the carrier confirms loss: issue a full refund or replacement within 2 business days.
+
+3.2 Damaged Product on Arrival
+  - Ask the customer to provide photos of the damage and the packaging.
+  - Issue an immediate replacement from Admin > Orders > Replacement.
+  - If product is out of stock: process a full refund immediately.
+  - Do not ask the customer to return a damaged item unless it is required for insurance claim.
+
+3.3 Wrong Item Delivered
+  - Log the error in Admin > Orders > Discrepancy Log.
+  - Arrange a prepaid return label via Shipping > Return Labels > Generate.
+  - Once the wrong item is dropped off (or confirmed via tracking), ship the correct item.
+  - Timeline: replace within 3–5 business days of drop-off confirmation.
+
+3.4 Return Label Requests
+  - Generate via Admin > Orders > Return > Generate Label. Send by email within 30 minutes.
+  - Return labels are valid for 14 days from generation.
+  - International return labels require pre-approval from the Logistics team.
+
+3.5 International Shipping: Customs and Duties
+  - Provide a commercial invoice copy to the customer for customs clearance.
+  - Duties and taxes are the responsibility of the customer unless stated otherwise.
+  - If customs hold exceeds 21 days, escalate to the Logistics team for intervention.
+
+SECTION 4: TECHNICAL ISSUES
+------------------------------
+4.1 Mobile App Crashes
+  - Ask for device model, OS version, and app version.
+  - Common fix: clear app cache or reinstall the application.
+  - If persistent: collect crash logs via Settings > Help > Send Diagnostic Report in-app.
+  - Escalate crash logs to the Mobile Engineering team within 4 hours.
+
+4.2 Integration and API Issues
+  - For webhook signature failures: verify the customer's endpoint is using the correct secret key.
+  - For rate limit issues: confirm the customer's plan limits and advise on upgrade if needed.
+  - API keys can be regenerated only by the account owner: Settings > API > Regenerate Key.
+  - Regenerating an API key invalidates the old key immediately.
+
+4.3 Data Sync and Export Issues
+  - For scheduled report failures: check the report configuration in Reports > Scheduled > Logs.
+  - For CSV import errors: validate file encoding (UTF-8 required) and column headers.
+  - Export failures may be due to data size limits. Advise the customer to use date-range filters.
+
+4.4 SSL / Custom Domain Issues
+  - SSL certificates are auto-renewed 30 days before expiry. Check renewal status in Domains > Certificates.
+  - For custom domain propagation delays: DNS TTL is typically 24–48 hours.
+  - For expired certificates: trigger manual renewal via Domains > Certificates > Force Renew.
+
+4.5 Performance Issues
+  - For slow dashboard loading: ask the customer to clear browser cache and disable extensions.
+  - If server-side: check the status page at status.example.com.
+  - If a recent deployment caused regression: escalate to Engineering with reproduction steps.
+
+4.6 Security Incidents
+  - For suspicious login alerts: immediately reset the customer's session tokens via Admin > Users > Invalidate Sessions.
+  - For phishing reports: forward the email headers to security@example.com.
+  - For active account compromises: escalate to the Security team immediately. SLA: 1 hour.
+
+SECTION 5: ESCALATION MATRIX
+-------------------------------
+| Issue Type                | First Response  | Escalation To    | SLA (Response) |
+|---------------------------|-----------------|------------------|----------------|
+| Account access            | Support Agent   | Account Team     | 4 hours        |
+| Billing / Refund          | Support Agent   | Billing Team     | 24 hours       |
+| Shipping / Logistics      | Support Agent   | Logistics Team   | 24 hours       |
+| Technical / App Bug       | Support Agent   | Engineering      | 4 hours        |
+| Security / Phishing       | Support Agent   | Security Team    | 1 hour         |
+| Legal / Privacy (GDPR)    | Support Agent   | Legal Team       | 48 hours       |
+| SSO / Enterprise          | Support Agent   | Enterprise Eng.  | 2 hours        |

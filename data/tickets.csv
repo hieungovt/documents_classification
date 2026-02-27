@@ -1,0 +1,201 @@
+ticket_id,subject,body,queue,language,sentiment_label
+T001,Cannot login to my account,"I have been trying to log in for the past hour and keep getting an error message saying my password is incorrect. I have already tried resetting it twice.",account_access,en,negative
+T002,Billing charge incorrect,"I was charged twice for my subscription this month. Please refund the duplicate charge immediately.",billing,en,negative
+T003,Product arrived damaged,"The item I ordered arrived completely broken. The packaging was intact but the product inside was cracked.",shipping,en,negative
+T004,How do I upgrade my plan?,"I want to move from the basic plan to the professional plan. What are the steps and will my data be migrated?",account_access,en,neutral
+T005,Refund request for order 8821,"I returned my order three weeks ago and still have not received my refund. Order number is 8821.",billing,en,negative
+T006,No puedo iniciar sesión,"Llevo dos días intentando entrar a mi cuenta y me dice que mi contraseña es incorrecta aunque acabo de restablecerla.",account_access,es,negative
+T007,Cargo incorrecto en mi tarjeta,"Me han cobrado dos veces el mismo mes. Necesito que me devuelvan el dinero lo antes posible.",billing,es,negative
+T008,Produit endommagé à la livraison,"J'ai reçu mon colis aujourd'hui et le produit est complètement cassé. L'emballage semblait intact de l'extérieur.",shipping,fr,negative
+T009,Comment annuler mon abonnement ?,"Je souhaite annuler mon abonnement avant la prochaine date de renouvellement. Pouvez-vous m'indiquer la procédure ?",account_access,fr,neutral
+T010,Remboursement non reçu,"J'ai retourné mon article il y a un mois et je n'ai toujours pas reçu mon remboursement.",billing,fr,negative
+T011,Konto gesperrt,"Mein Konto wurde ohne Vorwarnung gesperrt. Ich benötige sofortigen Zugang.",account_access,de,negative
+T012,Doppelte Abbuchung,"Es wurde zweimal der gleiche Betrag von meinem Konto abgebucht. Bitte erstatten Sie den doppelten Betrag.",billing,de,negative
+T013,Beschädigte Lieferung,"Das gelieferte Produkt war beim Empfang beschädigt. Die Verpackung war äußerlich in Ordnung.",shipping,de,negative
+T014,Conta bloqueada,"Minha conta foi bloqueada sem aviso. Preciso de acesso urgente para continuar meu trabalho.",account_access,pt,negative
+T015,Cobrança duplicada,"Fui cobrado duas vezes no mesmo mês. Por favor, processar o reembolso do valor duplicado.",billing,pt,negative
+T016,Item danificado,"Recebi meu pedido hoje e o produto estava completamente danificado. Preciso de uma substituição ou reembolso.",shipping,pt,negative
+T017,Password reset not working,"I clicked the password reset link in the email but it says the link has expired. I need to access my account urgently.",account_access,en,negative
+T018,Unexpected subscription charge,"I cancelled my subscription last month but was still charged this month. Please refund the amount.",billing,en,negative
+T019,Wrong item delivered,"I ordered a blue shirt size M but received a red shirt size L. Please send the correct item.",shipping,en,negative
+T020,Account verification issue,"I am trying to verify my email but the verification code never arrives in my inbox.",account_access,en,neutral
+T021,Promo code not applied,"I entered my promo code at checkout but the discount was not applied to my order.",billing,en,neutral
+T022,Tracking number not working,"I received a tracking number but when I check the courier website it says the number is invalid.",shipping,en,neutral
+T023,Cannot update payment method,"Every time I try to add a new credit card it shows an error and does not save.",billing,en,negative
+T024,App crashes on startup,"The mobile app crashes immediately after the splash screen on my iPhone 14.",technical,en,negative
+T025,Dark mode not saving,"I enable dark mode in settings but every time I close and reopen the app it resets to light mode.",technical,en,neutral
+T026,Notifications not working,"I have push notifications enabled but I am not receiving any alerts for new messages.",technical,en,negative
+T027,Data export not available,"The export button on my account page is greyed out and I cannot download my data.",technical,en,neutral
+T028,Two-factor authentication problem,"2FA is not sending the SMS code to my phone number even though it is correctly entered.",account_access,en,negative
+T029,Subscription renewal failed,"My subscription failed to renew even though my card details are correct. Now I have lost access.",billing,en,negative
+T030,Package lost in transit,"My package has been showing as in transit for 3 weeks. The courier cannot locate it.",shipping,en,negative
+T031,Ich kann mich nicht anmelden,"Ich versuche seit gestern, mich anzumelden, aber mein Passwort wird nicht akzeptiert.",account_access,de,negative
+T032,App stürzt beim Start ab,"Die App stürzt jedes Mal ab, wenn ich sie öffne. Ich nutze ein Samsung Galaxy S23.",technical,de,negative
+T033,Benachrichtigungen fehlen,"Ich erhalte keine Push-Benachrichtigungen obwohl sie in den Einstellungen aktiviert sind.",technical,de,neutral
+T034,Falsche Ware erhalten,"Ich habe einen schwarzen Laptop bekommen, obwohl ich einen silbernen bestellt habe.",shipping,de,negative
+T035,Remboursement refusé,"Ma demande de remboursement a été refusée alors que le produit était défectueux à la réception.",billing,fr,negative
+T036,Application plante,"L'application mobile se ferme systématiquement dès l'ouverture sur mon téléphone Android.",technical,fr,negative
+T037,Mauvaise adresse de livraison,"Le colis a été livré à une mauvaise adresse. Je n'ai jamais reçu l'article.",shipping,fr,negative
+T038,Problema de autenticación en dos pasos,"El código de verificación en dos pasos no llega a mi móvil. No puedo acceder a mi cuenta.",account_access,es,negative
+T039,App se cierra sola,"La aplicación se cierra de forma aleatoria durante el uso. Esto pasa varias veces al día.",technical,es,negative
+T040,Pedido perdido,"Mi pedido lleva tres semanas en tránsito y el transportista dice que no puede localizarlo.",shipping,es,negative
+T041,Aplicativo trava,"O aplicativo trava constantemente durante o uso no meu celular Android.",technical,pt,negative
+T042,Pedido atrasado,"Meu pedido deveria ter chegado há duas semanas e ainda não chegou. O rastreamento não é atualizado.",shipping,pt,negative
+T043,Problema com autenticação,"O código de 2 fatores não está chegando no meu telefone. Já tentei vários métodos sem sucesso.",account_access,pt,negative
+T044,Feature request: bulk export,"I would love the ability to export multiple reports at once instead of one by one.",technical,en,positive
+T045,Great service but missing dark mode,"Love the product overall but really need dark mode for late night use.",technical,en,positive
+T046,Reimbursement confirmation needed,"I received an email saying my refund was processed but have not seen the credit yet. How long does it take?",billing,en,neutral
+T047,Account locked after failed attempts,"My account got locked after 3 failed login attempts. Even though I know my password now I cannot get in.",account_access,en,negative
+T048,Delivery to wrong country,"My parcel was routed to Germany instead of Austria. Please correct the shipping destination.",shipping,en,negative
+T049,Subscription plan confusion,"I'm not sure which plan I'm currently on. The billing page shows two different plan names.",billing,en,neutral
+T050,Search function broken,"The search bar returns no results for any query I enter, even for exact product names.",technical,en,negative
+T051,No recibi el producto,"Pasaron 4 semanas desde mi compra y no he recibido nada. El seguimiento dice entregado pero nunca llegó.",shipping,es,negative
+T052,Error al procesar pago,"Al intentar realizar el pago me aparece un error 500. He intentado con tres tarjetas distintas.",billing,es,negative
+T053,Funcionalidad de búsqueda rota,"La barra de búsqueda no devuelve ningún resultado aunque escribo el nombre exacto del producto.",technical,es,negative
+T054,Compte suspendu injustement,"Mon compte a été suspendu sans raison valable. Je n'ai violé aucune règle d'utilisation.",account_access,fr,negative
+T055,Erreur de paiement,"Je reçois un message d'erreur à chaque tentative de paiement malgré des informations bancaires correctes.",billing,fr,negative
+T056,Livraison manquante,"Ma commande est marquée comme livrée mais je n'ai rien reçu. J'ai vérifié auprès de mes voisins.",shipping,fr,negative
+T057,Funktion exportieren fehlt,"Die Export-Schaltfläche fehlt in meinem Konto obwohl ich ein Pro-Abonnement habe.",technical,de,neutral
+T058,Zahlung schlägt fehl,"Jeder Zahlungsversuch schlägt fehl. Ich habe es mit zwei verschiedenen Karten versucht.",billing,de,negative
+T059,Paket an falsche Adresse,"Mein Paket wurde an eine falsche Adresse geliefert, obwohl ich die korrekte Adresse angegeben hatte.",shipping,de,negative
+T060,Conta inativa sem motivo,"Minha conta foi inativada sem nenhum motivo. Preciso dela para trabalhar.",account_access,pt,negative
+T061,Falha no processamento de pagamento,"O pagamento continua falhando mesmo com cartão válido. Já tentei três cartões diferentes.",billing,pt,negative
+T062,Data import failing,"When I try to import my CSV file the system shows a format error even though I am using the template.",technical,en,negative
+T063,Email change not reflected,"I updated my email address in settings three days ago but keep receiving emails at the old address.",account_access,en,neutral
+T064,Partial delivery received,"I ordered 5 items but only 3 arrived. The invoice says all 5 were shipped.",shipping,en,negative
+T065,Credit card expired update failed,"My card expired and when I try to add the new one it says card already exists.",billing,en,negative
+T066,Integration with Zapier broken,"The Zapier integration stopped working after last week's update. Webhooks are not firing.",technical,en,negative
+T067,Password policy too strict,"The new password policy requires 20 characters which is extremely difficult to remember.",account_access,en,neutral
+T068,Invoice PDF blank,"When I download my invoice it opens as a blank PDF document.",billing,en,negative
+T069,Customs held my package,"My international order has been held at customs for 2 weeks. Can you provide documentation?",shipping,en,neutral
+T070,API rate limits unclear,"The documentation does not clearly state the API rate limits per plan tier.",technical,en,neutral
+T071,No puedo descargar mi factura,"Al intentar descargar la factura el archivo PDF está en blanco.",billing,es,negative
+T072,Integración rota,"La integración con mi herramienta de CRM dejó de funcionar después de la última actualización.",technical,es,negative
+T073,Colis retenu en douane,"Mon colis international est bloqué à la douane depuis 3 semaines. J'ai besoin d'une déclaration.",shipping,fr,neutral
+T074,API nicht dokumentiert,"Die API-Ratenlimits sind in der Dokumentation nicht klar beschrieben.",technical,de,neutral
+T075,Rechnung ist leer,"Meine heruntergeladene Rechnung ist ein leeres PDF-Dokument.",billing,de,negative
+T076,Integração quebrada,"A integração com meu sistema ERP parou de funcionar após a última atualização da plataforma.",technical,pt,negative
+T077,Nota fiscal em branco,"O PDF da nota fiscal que baixei está completamente em branco.",billing,pt,negative
+T078,Received counterfeit product,"The product I received looks like a fake. The packaging quality and logo are completely different from what I expected.",shipping,en,negative
+T079,Two accounts merged incorrectly,"My personal and business accounts were merged by mistake. I need them separated again.",account_access,en,negative
+T080,Discount not reflected on invoice,"I applied a 20% discount code but my invoice shows the full price.",billing,en,neutral
+T081,App login loop,"After entering my credentials the app returns to the login screen without logging in.",account_access,en,negative
+T082,Wrong currency displayed,"The app is showing prices in USD but I am in the Eurozone. I need EUR prices.",technical,en,neutral
+T083,Pre-order not fulfilled,"My pre-order was supposed to ship last month. I have received no update on the status.",shipping,en,negative
+T084,Account downgraded unexpectedly,"My account was downgraded from Pro to Free without any notification or explanation.",account_access,en,negative
+T085,Subscription cancelled without request,"My subscription was cancelled without my consent. I never requested cancellation.",billing,en,negative
+T086,Se recibió producto falso,"El producto recibido parece una imitación de baja calidad. El empaque y el logo son diferentes al original.",shipping,es,negative
+T087,Moneda incorrecta,"La aplicación muestra precios en dólares pero yo estoy en México. Necesito precios en MXN.",technical,es,neutral
+T088,Compte rétrogradé sans préavis,"Mon compte a été rétrogradé du plan Pro au plan gratuit sans notification préalable.",account_access,fr,negative
+T089,Konto ohne Zustimmung herabgestuft,"Mein Konto wurde ohne meine Zustimmung von Pro auf Free herabgestuft.",account_access,de,negative
+T090,Assinatura cancelada sem pedido,"Minha assinatura foi cancelada sem que eu tivesse solicitado. Perdi acesso a todos os recursos.",billing,pt,negative
+T091,Calendar sync not working,"The calendar integration with Google Calendar stopped syncing events two days ago.",technical,en,negative
+T092,Slow loading times,"The dashboard takes over 30 seconds to load. This started after the recent update.",technical,en,negative
+T093,Email notifications duplicated,"I am receiving every email notification twice. My inbox is flooded.",technical,en,negative
+T094,Profile picture not uploading,"When I try to upload a profile picture I get an error saying the file is too large even for a 50KB image.",technical,en,negative
+T095,Mobile app missing features,"The mobile app is missing several features that are available on the desktop version.",technical,en,neutral
+T096,Sincronización de calendario rota,"La integración de calendario dejó de sincronizarse hace dos días.",technical,es,negative
+T097,Chargement lent,"Le tableau de bord met plus de 30 secondes à charger depuis la dernière mise à jour.",technical,fr,negative
+T098,Kalender synchronisiert nicht,"Die Kalenderintegration synchronisiert seit zwei Tagen keine Ereignisse mehr.",technical,de,negative
+T099,Calendário não sincroniza,"A integração com o Google Agenda parou de sincronizar há dois dias.",technical,pt,negative
+T100,Duplicate email notifications,"Receiving every notification email twice. Started happening after account settings change.",technical,en,negative
+T101,Order confirmation never received,"I placed an order an hour ago and never received a confirmation email. Was my order placed?",shipping,en,neutral
+T102,Refund to wrong account,"My refund was sent to an old bank account I no longer use. Please redirect it.",billing,en,negative
+T103,Can't delete account,"I have been trying to delete my account for a week but the delete button just spins and does not work.",account_access,en,negative
+T104,Language setting not saved,"I set the language to French but it resets to English every time I log out.",technical,en,neutral
+T105,Cannot access premium content,"I'm on the Pro plan but cannot access any premium features. Still shows upgrade button.",account_access,en,negative
+T106,Partner integration missing,"The partner API integration that was promised in Q4 has not been released yet.",technical,en,neutral
+T107,Incorrect tracking info,"The tracking page shows my order as delivered in another city. I have not received anything.",shipping,en,negative
+T108,Chargeback dispute help,"I filed a chargeback with my bank and need your help providing evidence of the charge.",billing,en,neutral
+T109,Broken image on product page,"Several product images on the website show as broken links.",technical,en,neutral
+T110,Gift wrapping not available,"I selected gift wrapping during checkout but it was not applied to my order.",shipping,en,neutral
+T111,Pedido sem confirmação,"Fiz um pedido há uma hora e não recebi e-mail de confirmação. O pedido foi processado?",shipping,pt,neutral
+T112,Reembolso na conta errada,"Meu reembolso foi enviado para uma conta bancária antiga. Por favor, redirecione o valor.",billing,pt,negative
+T113,Contenu premium inaccessible,"Je suis abonné au plan Pro mais je n'arrive pas à accéder aux fonctionnalités premium.",account_access,fr,negative
+T114,Einstellung wird nicht gespeichert,"Die Spracheinstellung wird nicht gespeichert und setzt sich nach jeder Abmeldung zurück.",technical,de,neutral
+T115,Contenido premium no disponible,"Estoy en el plan Pro pero el botón de actualización sigue apareciendo y no puedo acceder a las funciones premium.",account_access,es,negative
+T116,Shipping to PO box failed,"My order failed to ship because you don't accept PO box addresses. This was not stated during checkout.",shipping,en,negative
+T117,Tax invoice required,"I need a proper tax invoice for my business expense report. The current one doesn't include VAT details.",billing,en,neutral
+T118,Loyalty points missing,"I made a purchase last week but the loyalty points were never added to my account.",billing,en,neutral
+T119,App not available in my region,"The app is not available in my country's app store. How can I download it?",technical,en,neutral
+T120,Security breach concern,"I received a login alert from a location I don't recognize. I think my account was compromised.",account_access,en,negative
+T121,Preoccupazione per violazione sicurezza,"Ho ricevuto un avviso di accesso da una posizione sconosciuta. Temo che il mio account sia stato compromesso.",account_access,it,negative
+T122,Points de fidélité manquants,"J'ai effectué un achat la semaine dernière mais les points de fidélité n'ont pas été crédités.",billing,fr,neutral
+T123,Bonuspunkte fehlen,"Ich habe letzte Woche einen Kauf getätigt aber keine Bonuspunkte erhalten.",billing,de,neutral
+T124,Pontos de fidelidade não creditados,"Realizei uma compra semana passada e os pontos não foram adicionados à minha conta.",billing,pt,neutral
+T125,Puntos de lealtad no acreditados,"Hice una compra la semana pasada y los puntos de lealtad no se reflejaron en mi cuenta.",billing,es,neutral
+T126,Bulk discount not applied,"I ordered 100 units expecting the 15% bulk discount but was charged full price.",billing,en,negative
+T127,Order split into parts,"My order was split into 3 shipments without notification. This is very inconvenient.",shipping,en,neutral
+T128,Return label not received,"I requested a return label 5 days ago but have not received it via email.",shipping,en,neutral
+T129,Wrong address on invoice,"The billing address on my invoice is wrong. I need a corrected version for tax purposes.",billing,en,neutral
+T130,Feature not working as documented,"The feature described in the documentation does not behave as documented in the actual product.",technical,en,neutral
+T131,Rabatt nicht angewendet,"Ich habe meine Rabattkarte verwendet aber der Rabatt wurde nicht auf den Rechnungsbetrag angewendet.",billing,de,neutral
+T132,Etiqueta de devolución no recibida,"Solicité una etiqueta de devolución hace una semana y aún no la he recibido por correo.",shipping,es,neutral
+T133,Étiquette de retour non reçue,"J'ai demandé une étiquette de retour il y a 5 jours mais je ne l'ai toujours pas reçue.",shipping,fr,neutral
+T134,Etiqueta de devolução não recebida,"Solicitei uma etiqueta de devolução há 5 dias e ainda não a recebi.",shipping,pt,neutral
+T135,SSO login not working,"Single sign-on with our company's identity provider stopped working after a password rotation.",account_access,en,negative
+T136,Webhook signature invalid,"Our webhook endpoint is consistently receiving invalid signature errors since yesterday.",technical,en,negative
+T137,CSV import encoding error,"When importing UTF-8 CSV files the system shows garbled characters for non-ASCII content.",technical,en,negative
+T138,Report scheduled but not sent,"I have a weekly report scheduled but it hasn't been delivered for two weeks.",technical,en,negative
+T139,Permission level mismatch,"A team member's permission level shows differently in API response vs UI.",technical,en,neutral
+T140,SSO ne fonctionne plus,"L'authentification unique avec notre fournisseur d'identité a cessé de fonctionner.",account_access,fr,negative
+T141,SSO funktioniert nicht,"Die Single-Sign-On-Funktion mit unserem Unternehmens-Identitätsanbieter funktioniert nicht mehr.",account_access,de,negative
+T142,SSO no funciona,"El inicio de sesión único con nuestro proveedor de identidad dejó de funcionar.",account_access,es,negative
+T143,SSO com falha,"O login único com o provedor de identidade da nossa empresa parou de funcionar.",account_access,pt,negative
+T144,Bericht wird nicht gesendet,"Mein wöchentlicher Bericht wird seit zwei Wochen nicht mehr zugestellt.",technical,de,negative
+T145,Rapport non envoyé,"Mon rapport hebdomadaire n'a pas été livré depuis deux semaines.",technical,fr,negative
+T146,Relatório não enviado,"O relatório semanal agendado não foi entregue nas últimas duas semanas.",technical,pt,negative
+T147,Informe no enviado,"El informe semanal programado no se ha entregado en las últimas dos semanas.",technical,es,negative
+T148,Duplicate orders placed,"The checkout page submitted my order twice. I need one order cancelled and refunded.",billing,en,negative
+T149,Address validation too strict,"The address form rejects valid international addresses because of unexpected validation rules.",technical,en,neutral
+T150,Missing product documentation,"The product documentation referenced in the settings page returns a 404 error.",technical,en,neutral
+T151,Compte expiré,"Mon compte d'essai a expiré mais je n'ai reçu aucun avertissement avant l'expiration.",account_access,fr,neutral
+T152,Tarifa incorrecta facturada,"Se me cobró la tarifa estándar en lugar de la tarifa con descuento que acordamos por contrato.",billing,es,negative
+T153,Taxa incorreta cobrada,"Fui cobrado pela tarifa padrão em vez da tarifa com desconto conforme nosso contrato.",billing,pt,negative
+T154,Falscher Preis berechnet,"Mir wurde der Standardpreis statt des vertraglich vereinbarten Rabattpreises berechnet.",billing,de,negative
+T155,Wrong plan price charged,"I was charged the annual rate when I signed up for monthly billing.",billing,en,negative
+T156,Need to transfer account to new owner,"I am selling my business and need to transfer the account to the new owner's email.",account_access,en,neutral
+T157,GDPR data deletion request,"Under GDPR Article 17, I am requesting full deletion of all my personal data.",account_access,en,neutral
+T158,Data access request CCPA,"I am a California resident requesting a copy of all personal data you hold about me.",account_access,en,neutral
+T159,Demande de suppression RGPD,"Conformément à l'article 17 du RGPD, je demande la suppression complète de mes données personnelles.",account_access,fr,neutral
+T160,DSGVO Datenlöschungsanfrage,"Gemäß DSGVO Artikel 17 fordere ich die vollständige Löschung meiner persönlichen Daten.",account_access,de,neutral
+T161,Solicitação LGPD,"Com base na LGPD, solicito a exclusão completa de todos os meus dados pessoais.",account_access,pt,neutral
+T162,Solicitud RGPD,"Conforme al artículo 17 del RGPD, solicito la eliminación completa de mis datos personales.",account_access,es,neutral
+T163,API key regenerated without consent,"My API key was regenerated without my knowledge, breaking all my integrations.",technical,en,negative
+T164,Two users same email,"Two different users in my organization somehow ended up with the same email address.",account_access,en,negative
+T165,Scheduled maintenance not announced,"The system went down for 3 hours without any prior maintenance announcement.",technical,en,negative
+T166,Chat support unavailable,"The chat support option is always greyed out despite being listed as available 24/7.",technical,en,negative
+T167,SLA breach on ticket response,"My ticket was opened 5 days ago with no response. This breaches your stated 48-hour SLA.",technical,en,negative
+T168,Clé API régénérée sans permission,"Ma clé API a été régénérée sans mon consentement, causant des interruptions.",technical,fr,negative
+T169,API-Schlüssel ohne Zustimmung neu generiert,"Mein API-Schlüssel wurde ohne meine Zustimmung neu generiert.",technical,de,negative
+T170,API key regenerada sin consentimiento,"Se regeneró mi clave API sin mi permiso, lo que interrumpió todas mis integraciones.",technical,es,negative
+T171,Chave API regenerada sem consentimento,"Minha chave de API foi regerada sem meu consentimento, quebrando todas as integrações.",technical,pt,negative
+T172,Batch processing fails on large files,"Batch processing jobs fail with a timeout error on files larger than 100MB.",technical,en,negative
+T173,Audit log missing entries,"The audit log is missing entries for the past 48 hours. We need this for compliance.",technical,en,negative
+T174,Multi-currency not supported,"The platform only supports USD. We need multi-currency support for our European clients.",technical,en,neutral
+T175,Cannot revoke team member access,"The revoke access button is not working for user accounts. I need to remove an ex-employee immediately.",account_access,en,negative
+T176,Phishing email from your domain,"I received a suspicious email that appears to come from your domain. It asked for my credentials.",account_access,en,negative
+T177,Suspicious login alert,"There was a login to my account from a country I have never been to. Please help.",account_access,en,negative
+T178,Email spoofing from domain,"Someone is spoofing your domain to send phishing emails to our users.",technical,en,negative
+T179,Hameçonnage depuis votre domaine,"J'ai reçu un e-mail suspect qui semble provenir de votre domaine.",account_access,fr,negative
+T180,Phishing-E-Mail von Ihrer Domain,"Ich habe eine verdächtige E-Mail erhalten, die scheinbar von Ihrer Domain stammt.",account_access,de,negative
+T181,E-mail de phishing do seu domínio,"Recebi um e-mail suspeito que parece ser do seu domínio solicitando minhas credenciais.",account_access,pt,negative
+T182,Custom domain not propagating,"I added a custom domain 48 hours ago but DNS has not propagated yet.",technical,en,neutral
+T183,SSL certificate expired,"The SSL certificate on my subdomain expired and the site is now showing as insecure.",technical,en,negative
+T184,Slow API response times,"API response times have increased to over 5 seconds since last Thursday's deployment.",technical,en,negative
+T185,Data inconsistency between reports,"Two different reports in the dashboard show different totals for the same metric.",technical,en,negative
+T186,Certificado SSL expirado,"El certificado SSL de mi subdominio ha expirado y el sitio aparece como inseguro.",technical,es,negative
+T187,Certificat SSL expiré,"Le certificat SSL de mon sous-domaine a expiré et le site affiche une erreur de sécurité.",technical,fr,negative
+T188,SSL-Zertifikat abgelaufen,"Das SSL-Zertifikat meiner Subdomain ist abgelaufen.",technical,de,negative
+T189,Certificado SSL expirado,"O certificado SSL do meu subdomínio expirou e o site está mostrando como inseguro.",technical,pt,negative
+T190,Need refund for unused months,"I downgraded my plan but was charged for the remaining months. I need a pro-rated refund.",billing,en,neutral
+T191,Overpayment adjustment needed,"I was quoted one price but charged a higher amount. Please adjust and refund the difference.",billing,en,negative
+T192,Invoice in wrong language,"My invoice is generated in English but I need it in German for our local accounting.",billing,de,neutral
+T193,Receipt not matching payment,"The receipt amount does not match the payment amount shown in my bank statement.",billing,en,negative
+T194,Reembolso por meses não usados,"Fiz downgrade do plano mas fui cobrado pelos meses restantes. Preciso do reembolso proporcional.",billing,pt,neutral
+T195,Remboursement des mois non utilisés,"J'ai changé de plan mais j'ai été facturé pour les mois restants. Je demande un remboursement au prorata.",billing,fr,neutral
+T196,Rückerstattung für nicht genutzte Monate,"Ich habe meinen Plan herabgestuft aber wurde für die restlichen Monate berechnet.",billing,de,neutral
+T197,Reembolso por meses no utilizados,"Cambié a un plan inferior pero me cobraron los meses restantes. Solicito reembolso proporcional.",billing,es,neutral
+T198,VAT not applied on invoice,"As a business in the EU, VAT should have been charged on my invoice but was not.",billing,en,neutral
+T199,Account suspension appeal,"My account was suspended for violating terms of service but I believe this was an error.",account_access,en,neutral
+T200,Downgrade confirmation not received,"I requested a plan downgrade but di not receive any confirmation email.",account_access,en,neutral

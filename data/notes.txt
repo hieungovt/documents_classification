@@ -1,0 +1,51 @@
+INTERNAL OPERATIONAL NOTES — CUSTOMER SUPPORT TEAM
+====================================================
+
+NOTE 2026-01-10: Refund SLA Change
+Effective 2026-02-01, the refund processing SLA has been reduced from 14 business days to 5–10 business days. All agents must update canned responses accordingly. The billing system now sends an automatic confirmation email when a refund is initiated, so customers no longer need to call in to confirm.
+
+NOTE 2026-01-08: SSO Rollout for Enterprise Clients
+Enterprise accounts are now required to use SSO. Legacy username/password login will be disabled for enterprise accounts on 2026-03-01. Affected customers should receive migration instructions from their account manager. If customers contact support about SSO setup, direct them to the Enterprise SSO Setup Guide in the Help Center.
+
+NOTE 2026-01-06: App Version 4.2 Known Issues
+The following issues have been identified in mobile app version 4.2 (iOS and Android):
+  - Dark mode setting resets after app update (fix in progress, ETA 4.3)
+  - Calendar sync fails if Google account has more than 5 calendars (workaround: archive unused calendars)
+  - Profile picture upload fails for HEIC format on iOS (workaround: convert to JPG before uploading)
+Agents should proactively inform customers using version 4.2 about these known issues.
+
+NOTE 2025-12-20: Holiday Shipping Delays
+Due to high volume during the holiday season, carriers may experience 3–5 additional business days on deliveries. Please set appropriate expectations with customers and do not initiate lost package claims until 14 business days have elapsed from the expected delivery date.
+
+NOTE 2025-12-15: GDPR Data Request Intake Process Update
+All GDPR, CCPA, and LGPD data requests must now be logged in the Privacy Ticket Queue (not the general queue). Use the "Privacy Request" ticket type. The Legal team has SLA alerts set up on that queue. Misrouted requests are causing SLA breaches.
+
+NOTE 2025-12-10: Security Alert — Phishing Campaign Targeting Customers
+Our security team has detected a phishing campaign using a spoofed version of our domain. Customers may receive fake emails asking for login credentials. If a customer reports a suspicious email, collect the email headers and forward to security@example.com. We will not ask customers for their password under any circumstances.
+
+NOTE 2025-11-28: Loyalty Points Promotion Q4
+During Q4 2025, all purchases earn 2x loyalty points. Points credited under this promotion will be visible in the customer's account within 72 hours. If a customer reports missing promotion points, verify that their purchase was made between 2025-11-01 and 2025-12-31.
+
+NOTE 2025-11-20: Multi-Currency Billing Launch
+The platform now supports EUR, GBP, AUD, and CAD in addition to USD. Customers in the EU who are on legacy USD billing should be offered migration to EUR billing. For invoice language, customers can set their preferred invoice language in Account > Billing > Invoice Settings.
+
+NOTE 2025-11-15: CSV Import UTF-8 Requirement Update
+The data import system now strictly enforces UTF-8 encoding. Files encoded in ISO-8859-1 or Windows-1252 will cause garbled character errors for non-ASCII languages. Agents should advise customers to use a text editor that can convert file encoding (e.g., Notepad++ > Encoding > Convert to UTF-8).
+
+NOTE 2025-11-05: Custom Domain Propagation Times
+Recent infrastructure changes have extended DNS propagation times to up to 48 hours for custom domains. Customers adding a new custom domain should be advised to wait the full 48 hours before contacting support about propagation issues. SSL auto-provisioning triggers only after DNS propagation is confirmed.
+
+NOTE 2025-10-30: API Rate Limit Documentation Update
+The public API documentation now includes rate limits per plan tier. Free: 100 req/min. Pro: 1,000 req/min. Enterprise: 10,000 req/min. If a customer reports hitting rate limits, first confirm their plan tier, then advise on upgrade options if needed.
+
+NOTE 2025-10-15: Webhook Troubleshooting Guide Added to Help Center
+A new troubleshooting guide for webhook issues is available at help.example.com/webhooks. Key points:
+  - The webhook secret key is shown only once at creation time.
+  - Rotating the secret key immediately invalidates the old one.
+  - Test payloads can be sent from Settings > Integrations > Webhooks > Test.
+
+NOTE 2025-10-05: Audit Log Retention Policy
+Audit logs are retained for 90 days on the Pro plan and 365 days on the Enterprise plan. Customers on the Free plan do not have access to audit logs. If a customer reports missing audit log entries, verify their plan and check the correct date range.
+
+NOTE 2025-09-20: Return Policy Reminder
+Our return policy window is 30 days from delivery date. Exceptions (damaged goods, wrong item) are handled on a case-by-case basis and can be processed outside the 30-day window with manager approval. International returns must be pre-approved by the Logistics team.
